@@ -1,0 +1,81 @@
+<p align="center"><img src="images/logo.png" width="120" alt="Netwarden logo"></p>
+<h1 align="center">Netwarden</h1>
+<p align="center">Control your Huawei EchoLife HG8546M router from a Windows PC or an Android phone.</p>
+<p align="center">
+  <a href="https://github.com/jamilok-dev/Netwarden/releases/latest/download/Netwarden.exe"><b>Download for Windows</b></a> ·
+  <a href="https://github.com/jamilok-dev/Netwarden/releases/latest/download/Netwarden.apk"><b>Download for Android</b></a>
+</p>
+
+<p align="center"><img src="images/android-qr.svg" width="180" alt="QR code that downloads the Android app"><br>Scan with an Android phone to download the app</p>
+
+<p align="center"><img src="images/phones.png" alt="Home, Devices and Parental on a phone"></p>
+
+## What it does
+
+**Devices**
+- See who is connected, with signal strength, and give each device a name
+- Block or unblock a device with one tap
+- Cut the internet for everyone else with one button
+- Allow approved devices only, and get an alert when a new device joins
+
+**Wi-Fi**
+- Change the Wi-Fi name and password, or share them with a QR code
+- Guest Wi-Fi, a Wi-Fi timer and a speed limit for the whole Wi-Fi
+- Live speed and data used
+
+**Family**
+- Block ads and adult sites for every device on the router
+- Block chosen websites
+- Cut the internet at set hours for chosen devices
+
+**Router**
+- Speed test, connection check and fibre line health
+- Restart the router and change its login password
+
+Light and dark theme. English, Urdu and Roman Urdu. Android also has a fingerprint lock and a home screen widget.
+
+<p align="center"><img src="images/tour.gif" width="300" alt="A short tour of the app"></p>
+
+| Light | Dark |
+|---|---|
+| ![Devices on a PC, light theme](images/pc-light.png) | ![Devices on a PC, dark theme](images/pc-dark.png) |
+
+The pictures show sample devices.
+
+## Install
+
+**Windows:** download `Netwarden.exe` and open it. Nothing to install. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**; it appears because the app is not signed with a paid certificate.
+
+**Android 8 or newer:** download `Netwarden.apk`, open it and allow the installation when the phone asks.
+
+Windows 10 also needs Microsoft's free [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/); Windows 11 has it already.
+
+Connect to the router's own network, open the app and log in with the router's user name and password. The router's address is normally `192.168.100.1`.
+
+When a new version is out, the app shows it on the login page and on Home, and updates itself after you agree.
+
+## Good to know
+
+- Made for the **Huawei EchoLife HG8546M**. Other models are not supported.
+- Internet providers change this router's software, so some options may be missing on yours.
+- Ads inside YouTube, Facebook, Instagram and TikTok stay. A device with a VPN or Private DNS goes around the filter.
+- Use it only on a router you own or are allowed to manage.
+
+## Privacy
+
+- No account, no tracking. The app talks to your router directly.
+- Your router password is saved only if you tick **Remember password**. It is encrypted and stays on your device.
+- The app uses the internet only to look for updates (GitHub), for the speed test (Cloudflare) and for the connection check.
+- With the ads and adult sites filter on, the names of the websites your network opens are looked up by [AdGuard DNS](https://adguard-dns.io). Before it switches on, the app asks those servers for one test name.
+
+## Support
+
+Questions and problems: open an [issue](https://github.com/jamilok-dev/Netwarden/issues).
+
+## License
+
+Free to use. All rights reserved. The source code is not published.
+
+Netwarden is an independent app. It is not made by or connected with Huawei.
+
+Developed by Jamil Anwar
