@@ -1,0 +1,24 @@
+name: Release
+# A push to the branch "upload" carries the two apps. They become a release and the branch goes away again.
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          git clone --quiet --depth 1 --branch upload "https://github.com/$GH_REPO" files
+          cd files/release
+          sha256sum --check SHA256SUMS
+          tag=$(cat TAG)
+          extra=(--latest)
+          case "$tag" in *-test*) extra=(--prerelease --latest=false) ;; esac
+          gh release create "$tag" Netwarden.exe Netwarden.apk --target main --title "Netwarden ${tag#v}" --notes-file NOTES.md "${extra[@]}"
+      - if: always()
+        run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/upload"
