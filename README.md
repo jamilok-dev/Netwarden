@@ -21,7 +21,12 @@
 **Wi-Fi**
 - Change the Wi-Fi name and password, or share them with a QR code
 - Guest Wi-Fi, a Wi-Fi timer and a speed limit for the whole Wi-Fi
-- Live speed and data used
+- Data used today, yesterday and this month
+
+**Speed**
+- Live download and upload of all devices together, with Wi-Fi and cable apart
+- On Windows also this PC's own speed next to the total: `12.3 / 24.6` means this PC / all devices
+- The same on the taskbar while the window is closed or minimized, in four styles, on the left or the right
 
 **Family**
 - Block ads and adult sites for every device on the router
@@ -40,11 +45,17 @@ Light and dark theme. English, Urdu and Roman Urdu. Android also has a fingerpri
 |---|---|
 | ![Devices on a PC, light theme](images/pc-light.png) | ![Devices on a PC, dark theme](images/pc-dark.png) |
 
-The pictures show sample devices.
+The speed on the Windows taskbar, in its four styles:
+
+<p align="center"><img src="images/taskbar.png" width="620" alt="The four styles of the speed on the taskbar, light and dark"></p>
+
+The pictures show sample devices and numbers.
 
 ## Install
 
 **Windows:** download `Netwarden.exe` and open it. Nothing to install. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**; it appears because the app is not signed with a paid certificate.
+
+Closing the window with the X keeps the app running, so that the speed stays on the taskbar. To end it, right-click the speed and choose **Exit**, or switch **Speed on the taskbar** off under **More**.
 
 **Android 8 or newer:** download `Netwarden.apk`, open it and allow the installation when the phone asks.
 
