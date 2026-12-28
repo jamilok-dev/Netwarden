@@ -57,6 +57,8 @@ The pictures show sample devices and numbers.
 
 Closing the window with the X keeps the app running, so that the speed stays on the taskbar. To end it, right-click the speed and choose **Exit**, or switch **Speed on the taskbar** off under **More**.
 
+The app starts with Windows, next to the clock and without a window. With a saved password it also logs in by itself, only on the router that password was saved for. Switch **Start with Windows** off under **More** if you do not want this.
+
 **Android 8 or newer:** download `Netwarden.apk`, open it and allow the installation when the phone asks.
 
 Windows 10 also needs Microsoft's free [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/); Windows 11 has it already.
@@ -75,7 +77,7 @@ When a new version is out, the app shows it on the login page and on Home, and u
 ## Privacy
 
 - No account, no tracking. The app talks to your router directly.
-- Your router password is saved only if you tick **Remember password**. It is encrypted and stays on your device.
+- Your router password is saved while **Remember password** is ticked, which it is at first. It is encrypted and stays on your device. Untick it before you log in and nothing is saved.
 - The app uses the internet only to look for updates (GitHub), for the speed test (Cloudflare) and for the connection check.
 - With the ads and adult sites filter on, the names of the websites your network opens are looked up by [AdGuard DNS](https://adguard-dns.io). Before it switches on, the app asks those servers for one test name.
 
