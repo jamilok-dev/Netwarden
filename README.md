@@ -29,7 +29,7 @@
 - The same on the taskbar while the window is closed or minimized, in four styles, on the left or the right
 
 **Family**
-- Block ads and adult sites for every device on the router
+- Adult sites are blocked for every device on the router from the first login; YouTube and news stay open, and one button switches it off
 - Block chosen websites
 - Cut the internet at set hours for chosen devices
 
@@ -71,7 +71,7 @@ When a new version is out, the app shows it on the login page and on Home, and u
 
 - Made for the **Huawei EchoLife HG8546M**. Other models are not supported.
 - Internet providers change this router's software, so some options may be missing on yours.
-- Ads inside YouTube, Facebook, Instagram and TikTok stay. A device with a VPN or Private DNS goes around the filter.
+- **Block adult sites** closes porn sites, not single pictures inside other sites and apps, and it does not block ads. A device with a VPN or Private DNS goes around the filter.
 - Use it only on a router you own or are allowed to manage.
 
 ## Privacy
@@ -79,7 +79,7 @@ When a new version is out, the app shows it on the login page and on Home, and u
 - No account, no tracking. The app talks to your router directly.
 - Your router password is saved while **Remember password** is ticked, which it is at first. It is encrypted and stays on your device. Untick it before you log in and nothing is saved.
 - The app uses the internet only to look for updates (GitHub), for the speed test (Cloudflare) and for the connection check.
-- With the ads and adult sites filter on, the names of the websites your network opens are looked up by [AdGuard DNS](https://adguard-dns.io). Before it switches on, the app asks those servers for one test name.
+- **Block adult sites** is on from the first login (a router with its own name servers is left alone). While it is on, the names of the websites your network opens are looked up by [Cloudflare](https://developers.cloudflare.com/1.1.1.1/setup/). Before it switches on, the app asks those servers for one test name.
 
 ## Support
 
