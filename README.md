@@ -79,7 +79,7 @@ When a new version is out, the app shows it on the login page and on Home, and u
 - No account, no tracking. The app talks to your router directly.
 - Your router password is saved while **Remember password** is ticked, which it is at first. It is encrypted and stays on your device. Untick it before you log in and nothing is saved.
 - The app uses the internet only to look for updates (GitHub), for the speed test (Cloudflare) and for the connection check.
-- **Block adult sites** is on from the first login (a router with its own name servers is left alone). While it is on, the names of the websites your network opens are looked up by [Cloudflare](https://developers.cloudflare.com/1.1.1.1/setup/). Before it switches on, the app asks those servers for one test name.
+- **Block adult sites** is on from the first login (a router with its own name servers is left alone). While it is on, the names of the websites your network opens are looked up by [CleanBrowsing](https://cleanbrowsing.org/filters/). Before it switches on, the app asks those servers for one test name.
 
 ## Support
 
