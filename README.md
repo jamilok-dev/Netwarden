@@ -29,7 +29,7 @@
 - The same on the taskbar while the window is closed or minimized, in four styles, on the left or the right
 
 **Family**
-- Adult sites are blocked for every device on the router from the first login; YouTube and news stay open, and one button switches it off
+- AdGuard Family (adult sites and ads) on the single devices you choose, with the steps shown in the app; the router stays as it is
 - Block chosen websites
 - Cut the internet at set hours for chosen devices
 
@@ -71,7 +71,7 @@ When a new version is out, the app shows it on the login page and on Home, and u
 
 - Made for the **Huawei EchoLife HG8546M**. Other models are not supported.
 - Internet providers change this router's software, so some options may be missing on yours.
-- **Block adult sites** closes porn sites, not single pictures inside other sites and apps, and it does not block ads. A device with a VPN or Private DNS goes around the filter.
+- **AdGuard Family** is set up on each device by itself, because this router cannot give one device its own DNS. The app shows the steps for Android, iPhone, TV and Windows; on an Android 9 or newer phone it copies the name, opens the settings and shows whether it is on. It closes adult sites and most ads and hides some YouTube videos on that device.
 - Use it only on a router you own or are allowed to manage.
 
 ## Privacy
@@ -79,7 +79,7 @@ When a new version is out, the app shows it on the login page and on Home, and u
 - No account, no tracking. The app talks to your router directly.
 - Your router password is saved while **Remember password** is ticked, which it is at first. It is encrypted and stays on your device. Untick it before you log in and nothing is saved.
 - The app uses the internet only to look for updates (GitHub), for the speed test (Cloudflare) and for the connection check.
-- **Block adult sites** is on from the first login (a router with its own name servers is left alone). While it is on, the names of the websites your network opens are looked up by [CleanBrowsing](https://cleanbrowsing.org/filters/). Before it switches on, the app asks those servers for one test name.
+- A device with **AdGuard Family** looks up website names at [AdGuard DNS](https://adguard-dns.io/). The app itself sends nothing there.
 
 ## Support
 
