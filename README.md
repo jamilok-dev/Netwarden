@@ -52,7 +52,7 @@ The pictures show sample devices and numbers.
 
 ## Install
 
-**Windows:** download `Netwarden.exe` and open it. Nothing to install. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**; it appears because the app is not signed with a paid certificate.
+**Windows:** download `Netwarden.exe` and open it. It installs itself, takes the place of an older copy and makes a shortcut on the desktop. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**; it appears because the app is not signed with a paid certificate.
 
 Closing the window with the X keeps the app running, so that the speed stays on the taskbar. To end it, right-click the speed and choose **Exit**, or switch **Speed on the taskbar** off under **More**.
 
